@@ -3,4 +3,4 @@ WebSite to introduce Arbiter Store, their products, location, Social networks, c
 
 Pictures
 
-![](https://www.dropbox.com/home/pepe/Pasantia%20corta/Pasantia%20Pepe%20Proyecto/Imagenes%20Arbiter/pagina?preview=Home.png)
+![Home Page](https://www.dropbox.com/s/2aabhcspayc4eue/Home.png?dl=0)
