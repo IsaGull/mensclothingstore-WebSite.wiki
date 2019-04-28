@@ -1,6 +1,6 @@
-# Arbiter Desing & Fashion For Mens
+# Desing & Fashion For Mens
 ## Summary
-### WebSite to introduce Arbiter Store, their products, location, Social networks, contact info and monthly statistics about sells, customers and clothes for administrative staff from the store
+### WebSite to introduce a clothing store for mens, their products, location, Social networks, contact info and monthly statistics about sells, customers and clothes for administrative staff from the store
 
 ## Pictures
 ![Home Page](https://user-images.githubusercontent.com/47294854/52177125-6f838e80-27b4-11e9-956e-02b6ef18b5d0.png)
